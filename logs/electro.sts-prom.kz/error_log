@@ -1,0 +1,55 @@
+[Fri Feb 07 19:25:06.634613 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 07 19:30:14.076172 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 07 19:51:54.186454 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 07 20:00:08.645451 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Feb 07 23:52:11.126174 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 00:00:07.432896 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 04:00:08.752649 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 05:07:54.710561 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 06:03:12.558876 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 06:08:21.449768 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 06:13:29.382821 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 08:51:16.266392 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 10:00:08.505887 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 11:09:39.969004 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 14:00:07.825641 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 14:36:46.262515 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 14:41:50.165739 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 17:51:43.523859 2025] [ssl:warn] [pid 3446253:tid 3446253] AH01909: electro.sts-prom.kz:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Feb 08 18:46:10.741100 2025] [access_compat:error] [pid 2022094:tid 2022211] [client 138.68.82.23:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Sun Feb 09 09:32:44.787531 2025] [access_compat:error] [pid 3054307:tid 3054334] [client 213.232.87.228:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Wed Apr 09 20:53:00.598412 2025] [access_compat:error] [pid 2538625:tid 2538800] [client 178.128.207.138:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Sat Apr 12 07:27:04.013783 2025] [proxy_fcgi:error] [pid 2236383:tid 2236435] [client 154.83.103.207:0] AH01071: Got error 'Primary script unknown\n'
+[Sat Apr 12 07:27:04.286471 2025] [access_compat:error] [pid 2236383:tid 2236395] [client 154.83.103.207:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Sat Apr 12 12:12:10.698149 2025] [proxy_fcgi:error] [pid 2390226:tid 2390272] [client 154.83.103.104:0] AH01071: Got error 'Primary script unknown\n'
+[Sat Apr 12 12:12:10.966405 2025] [access_compat:error] [pid 2386443:tid 2386458] [client 154.83.103.104:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Sun Jun 08 20:53:21.596527 2025] [access_compat:error] [pid 3580847:tid 3581033] [client 207.154.212.47:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Wed Jun 25 16:14:13.101453 2025] [authz_core:error] [pid 2580303:tid 2580310] [client 185.177.72.201:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Sun Jun 29 06:12:34.831681 2025] [authz_core:error] [pid 3539053:tid 3539070] [client 185.177.72.201:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Sat Jul 12 17:26:52.467271 2025] [autoindex:error] [pid 171331:tid 171392] [client 179.43.150.26:0] AH01276: Cannot serve directory /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/assets/images/: No matching DirectoryIndex (index.html,index.cgi,index.pl,index.php,index.xhtml,index.htm,index.shtml) found, and server-generated directory index forbidden by Options directive
+[Mon Jul 14 04:10:34.959864 2025] [authz_core:error] [pid 1862592:tid 1862621] [client 185.177.72.12:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Wed Jul 16 01:33:31.403359 2025] [authz_core:error] [pid 49857:tid 49865] [client 185.177.72.106:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Wed Jul 23 16:33:44.602237 2025] [authz_core:error] [pid 1444752:tid 1444756] [client 185.177.72.16:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Thu Jul 24 21:46:04.621335 2025] [authz_core:error] [pid 2863984:tid 2864019] [client 185.177.72.204:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Thu Aug 07 20:51:34.604244 2025] [access_compat:error] [pid 20327:tid 20446] [client 46.101.1.225:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Fri Aug 08 12:59:14.685321 2025] [authz_core:error] [pid 1070684:tid 1070713] [client 185.177.72.10:0] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Mon Oct 06 20:51:48.986631 2025] [access_compat:error] [pid 3730095:tid 3730249] [client 178.128.207.138:0] AH01797: client denied by server configuration: /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/server-status
+[Sun Oct 12 17:56:54.369174 2025] [autoindex:error] [pid 2861225:tid 2861264] [client 93.123.109.60:0] AH01276: Cannot serve directory /var/www/vhosts/sts-prom.kz/electro.sts-prom.kz/assets/: No matching DirectoryIndex (index.html,index.cgi,index.pl,index.php,index.xhtml,index.htm,index.shtml) found, and server-generated directory index forbidden by Options directive
+[Sat Oct 18 20:01:31.524273 2025] [proxy:error] [pid 2097435:tid 2097552] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /var/opt/remi/scls/php72/run/php-fpm/www.sock (localhost:8000) failed
+[Sat Oct 18 20:01:31.524341 2025] [proxy_fcgi:error] [pid 2097435:tid 2097552] [client 13.37.213.101:0] AH01079: failed to make connection to backend: localhost
+[Sat Oct 18 20:01:31.893004 2025] [proxy:error] [pid 2097435:tid 2097573] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /var/opt/remi/scls/php72/run/php-fpm/www.sock (localhost:8000) failed
+[Sat Oct 18 20:01:31.893096 2025] [proxy_fcgi:error] [pid 2097435:tid 2097573] [client 13.37.213.101:0] AH01079: failed to make connection to backend: localhost
+[Sat Oct 18 20:01:32.267223 2025] [cgid:error] [pid 2097664:tid 2097795] [client 13.37.213.101:0] AH01264: stderr from /var/www/cgi-bin/phpinfo.php.save: script not found or unable to stat
+[Sat Oct 18 20:01:32.597762 2025] [cgid:error] [pid 2097663:tid 2097669] [client 13.37.213.101:0] AH01264: stderr from /var/www/cgi-bin/info.php.save: script not found or unable to stat
+[Sun Oct 19 02:44:41.984525 2025] [proxy:error] [pid 2416495:tid 2416547] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /var/opt/remi/scls/php72/run/php-fpm/www.sock (localhost:8000) failed
+[Sun Oct 19 02:44:41.984585 2025] [proxy_fcgi:error] [pid 2416495:tid 2416547] [client 18.134.5.116:0] AH01079: failed to make connection to backend: localhost
+[Sun Oct 19 02:44:42.366080 2025] [proxy:error] [pid 2414463:tid 2414514] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /var/opt/remi/scls/php72/run/php-fpm/www.sock (localhost:8000) failed
+[Sun Oct 19 02:44:42.366131 2025] [proxy_fcgi:error] [pid 2414463:tid 2414514] [client 18.134.5.116:0] AH01079: failed to make connection to backend: localhost
+[Sun Oct 19 02:44:42.758681 2025] [cgid:error] [pid 2414463:tid 2414496] [client 18.134.5.116:0] AH01264: stderr from /var/www/cgi-bin/phpinfo.php.save: script not found or unable to stat
+[Sun Oct 19 02:44:43.053976 2025] [cgid:error] [pid 2414463:tid 2414511] [client 18.134.5.116:0] AH01264: stderr from /var/www/cgi-bin/info.php.save: script not found or unable to stat
+[Mon Nov 17 20:44:30.030482 2025] [proxy:error] [pid 2809373:tid 2809412] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /var/opt/remi/scls/php72/run/php-fpm/www.sock (localhost:8000) failed
+[Mon Nov 17 20:44:30.031883 2025] [proxy_fcgi:error] [pid 2809373:tid 2809412] [client 3.110.137.212:0] AH01079: failed to make connection to backend: localhost
+[Mon Nov 17 20:44:30.037895 2025] [cgid:error] [pid 2809373:tid 2809390] [client 3.110.137.212:0] AH01264: stderr from /var/www/cgi-bin/phpinfo.php.save: script not found or unable to stat
+[Mon Nov 17 20:44:30.038689 2025] [cgid:error] [pid 2809373:tid 2809412] [client 3.110.137.212:0] AH01264: stderr from /var/www/cgi-bin/info.php.save: script not found or unable to stat
+[Mon Nov 17 20:44:30.061984 2025] [proxy:error] [pid 2809373:tid 2809423] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /var/opt/remi/scls/php72/run/php-fpm/www.sock (localhost:8000) failed
+[Mon Nov 17 20:44:30.062032 2025] [proxy_fcgi:error] [pid 2809373:tid 2809423] [client 3.110.137.212:0] AH01079: failed to make connection to backend: localhost
